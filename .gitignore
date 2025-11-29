@@ -4,3 +4,8 @@ whatsapp_session/
 .wwebjs_cache/
 *.session
 *.log
+node_modules/
+package-lock.json
+node_modules/
+*.session
+*.log
