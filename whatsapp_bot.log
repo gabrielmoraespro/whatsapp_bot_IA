@@ -1,0 +1,325 @@
+2025-11-28 23:55:25,262 - __main__ - INFO - ✅ Groq Engine (WhatsApp Mode)
+2025-11-28 23:55:25,262 - __main__ - INFO - ⚙️  Configurando servidor WhatsApp...
+2025-11-28 23:55:25,262 - __main__ - INFO - 📦 Instalando dependências Node.js...
+2025-11-28 23:55:25,263 - __main__ - INFO - Execute: npm install
+2025-11-28 23:58:50,145 - __main__ - INFO - 🚀 Iniciando bot WhatsApp...
+2025-11-28 23:58:50,146 - __main__ - INFO - 👂 Aguardando mensagens do WhatsApp...
+2025-11-28 23:58:50,296 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:58:50,296 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:58:55,302 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:58:55,302 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:00,307 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:00,307 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:05,313 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:05,313 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:10,318 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:10,318 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:15,323 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:15,323 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:20,328 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:20,328 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:25,334 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:25,334 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:30,340 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:30,340 - __main__ - ERROR - Execute: node server.js
+2025-11-28 23:59:35,346 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-28 23:59:35,346 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:01:05,022 - __main__ - INFO - ✅ Groq Engine (WhatsApp Mode)
+2025-11-29 00:01:05,023 - __main__ - INFO - ⚙️  Configurando servidor WhatsApp...
+2025-11-29 00:01:05,023 - __main__ - INFO - 📦 Instalando dependências Node.js...
+2025-11-29 00:01:05,023 - __main__ - INFO - Execute: npm install
+2025-11-29 00:01:43,142 - __main__ - INFO - 🚀 Iniciando bot WhatsApp...
+2025-11-29 00:01:43,142 - __main__ - INFO - 👂 Aguardando mensagens do WhatsApp...
+2025-11-29 00:01:46,442 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:01:46,607 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:01:46,609 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:01:49,696 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:01:49,696 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:01:49,730 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:01:49,731 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:01:52,545 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:01:52,545 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:01:52,598 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:01:52,599 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:01:53,942 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:01:53,943 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:01:53,984 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:01:53,985 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:01:56,287 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:01:56,287 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:01:56,324 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:01:56,325 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:01:58,630 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:01:58,631 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:01:58,661 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:01:58,662 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:01,391 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:01,391 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:01,436 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:01,436 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:04,862 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:04,866 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:04,911 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:04,912 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:07,019 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:07,019 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:07,050 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:07,051 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:10,012 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:10,012 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:10,050 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:10,050 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:11,733 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:11,733 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:11,766 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:11,767 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:13,281 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:13,281 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:13,312 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:13,313 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:14,610 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:14,610 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:14,642 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:14,642 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:16,049 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:16,049 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:16,084 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:16,084 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:19,037 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:19,037 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:19,069 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:19,070 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:20,226 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:20,227 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:20,259 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:20,260 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:22,438 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:22,439 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:22,468 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:22,468 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:24,671 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:24,671 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:24,704 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:24,705 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:27,679 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:27,679 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:27,710 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:27,710 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:32,000 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:32,000 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:32,033 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:32,034 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:33,937 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:33,937 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:33,972 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:33,973 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:36,458 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:36,458 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:36,494 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:36,494 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:39,768 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:39,771 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:39,805 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:39,806 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:41,667 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:41,667 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:41,706 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:41,707 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:43,844 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:43,844 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:43,876 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:43,876 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:47,232 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:47,232 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:47,275 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:47,275 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:49,302 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:49,302 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:49,334 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:49,335 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:50,878 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:50,878 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:50,913 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:50,913 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:53,541 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:53,541 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:53,575 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:53,575 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:56,758 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:56,758 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:56,789 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:56,789 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:02:58,428 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:02:58,429 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:02:58,459 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:02:58,460 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:03:00,623 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:03:00,624 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:03:00,654 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:03:00,654 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:03:01,804 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:03:01,804 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:03:01,834 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:03:01,835 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:03:04,812 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:03:04,812 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:03:04,843 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:03:04,843 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:03:06,150 - __main__ - INFO - ✅ Resposta enviada para Desconhecido
+2025-11-29 00:03:06,150 - __main__ - INFO - 🤖 Gerando resposta para Desconhecido...
+2025-11-29 00:03:06,179 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-29 00:03:06,180 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-29 00:05:53,061 - __main__ - INFO - ✅ Gemini Engine (WhatsApp Mode)
+2025-11-29 00:05:53,061 - __main__ - INFO - ⚙️  Configurando servidor WhatsApp...
+2025-11-29 00:05:53,061 - __main__ - INFO - 📦 Instalando dependências Node.js...
+2025-11-29 00:05:53,061 - __main__ - INFO - Execute: npm install
+2025-11-29 00:06:30,493 - __main__ - INFO - 🚀 Iniciando bot WhatsApp...
+2025-11-29 00:06:30,493 - __main__ - INFO - 👂 Aguardando mensagens do WhatsApp...
+2025-11-29 00:09:16,912 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:16,912 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:21,918 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:21,918 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:26,920 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:26,920 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:31,926 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:31,926 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:36,931 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:36,931 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:41,937 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:41,937 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:46,940 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:46,940 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:51,944 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:51,944 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:09:56,950 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:09:56,950 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:01,956 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:01,956 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:06,962 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:06,962 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:11,966 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:11,967 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:16,972 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:16,972 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:21,978 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:21,978 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:26,983 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:26,983 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:31,990 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:31,990 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:36,996 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:36,997 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:42,002 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:42,003 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:47,008 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:47,008 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:52,014 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:52,014 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:10:57,019 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:10:57,019 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:02,025 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:02,025 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:07,033 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:07,034 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:12,039 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:12,040 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:17,045 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:17,045 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:22,051 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:22,052 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:27,058 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:27,058 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:32,063 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:32,064 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:37,069 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:37,069 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:42,075 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:42,075 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:47,081 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:47,082 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:52,088 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:52,088 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:11:57,094 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:11:57,094 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:02,100 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:02,100 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:07,105 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:07,105 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:12,111 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:12,111 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:17,120 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:17,120 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:22,125 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:22,126 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:27,129 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:27,129 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:32,134 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:32,135 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:37,140 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:37,140 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:42,146 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:42,146 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:47,152 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:47,152 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:52,158 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:52,158 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:12:57,164 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:12:57,165 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:02,169 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:02,170 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:07,175 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:07,175 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:12,181 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:12,181 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:17,187 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:17,187 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:22,193 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:22,193 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:27,198 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:27,198 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:32,203 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:32,203 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:37,208 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:37,209 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:42,215 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:42,215 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:47,220 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:47,220 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:52,226 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:52,226 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:13:57,231 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:13:57,231 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:02,237 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:02,237 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:07,243 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:07,243 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:12,249 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:12,249 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:17,254 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:17,254 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:22,260 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:22,260 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:34,301 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:34,301 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:39,307 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:39,307 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:44,310 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:44,310 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:49,316 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:49,316 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:54,321 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:54,322 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:14:59,327 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:14:59,327 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:15:04,332 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:15:04,333 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:15:09,339 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:15:09,341 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:15:14,347 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:15:14,348 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:15:19,353 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:15:19,353 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:15:24,359 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:15:24,359 - __main__ - ERROR - Execute: node server.js
+2025-11-29 00:15:29,367 - __main__ - ERROR - ❌ Servidor Node.js não está rodando!
+2025-11-29 00:15:29,368 - __main__ - ERROR - Execute: node server.js
