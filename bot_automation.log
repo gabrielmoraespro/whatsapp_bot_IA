@@ -1,0 +1,252 @@
+2025-11-28 23:42:31,397 - __main__ - INFO - ✅ Groq AI Engine inicializado (GRÁTIS)
+2025-11-28 23:42:31,425 - telethon.network.mtprotosender - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-11-28 23:42:33,520 - telethon.network.mtprotosender - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-11-28 23:42:34,321 - __main__ - ERROR - ❌ Erro ao listar conversas: The key is not registered in the system (caused by GetDialogsRequest)
+2025-11-28 23:42:34,322 - __main__ - INFO - 🚀 Iniciando sistema de automação...
+2025-11-28 23:42:49,144 - telethon.client.users - INFO - Phone migrated to 1
+2025-11-28 23:42:49,344 - telethon.client.telegrambaseclient - INFO - Reconnecting to new data center 1
+2025-11-28 23:42:49,552 - telethon.network.mtprotosender - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-11-28 23:42:49,552 - telethon.network.mtprotosender - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-11-28 23:42:49,553 - telethon.network.mtprotosender - INFO - Connecting to 149.154.175.58:443/TcpFull...
+2025-11-28 23:42:51,304 - telethon.network.mtprotosender - INFO - Connection to 149.154.175.58:443/TcpFull complete!
+2025-11-28 23:42:59,597 - __main__ - INFO - ✅ Cliente Telegram conectado
+2025-11-28 23:42:59,597 - __main__ - INFO - 🤖 Bot ativo e aguardando mensagens...
+2025-11-28 23:44:52,535 - __main__ - INFO - 📨 Mensagem de blackconsultaasbot: ⚠️ Você precisa ter uma assinatura ativa para util...
+2025-11-28 23:44:57,542 - __main__ - ERROR - ❌ Erro: You can't write in this chat (caused by SetTypingRequest)
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 482, in handle_new_message
+    async with self.client.action(event.chat_id, 'typing'):
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 73, in __aexit__
+    await self._task
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 85, in _update
+    await self._client(self._request)
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SetTypingRequest)
+2025-11-28 23:48:52,949 - telethon.client.updates - INFO - Got difference for channel 3067567954 updates
+2025-11-28 23:48:52,950 - __main__ - INFO - 📨 Mensagem de Vieira: /nome guilherme freitas costa...
+2025-11-28 23:48:52,950 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 🔍 CONSULTA DE NOME REALIZADA
+
+RESULTADO DISPONÍVEL...
+2025-11-28 23:48:52,950 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 📄 RESULTADO DISPONÍVEL EM PDF
+🤖 BOT: @QueryBuscasB...
+2025-11-28 23:48:52,950 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:48:52,951 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:48:52,951 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:48:52,951 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:48:52,951 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:48:52,952 - __main__ - INFO - 📨 Mensagem de edunsk: /telefone 11964171574...
+2025-11-28 23:48:57,409 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 📄 RESULTADO DISPONÍVEL EM PDF
+🤖 BOT: @QueryBuscasB...
+2025-11-28 23:48:57,410 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 🔍 CONSULTA DE TELEFONE REALIZADA
+
+RESULTADO DISPON...
+2025-11-28 23:48:58,579 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,579 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,619 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,619 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,652 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,653 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,691 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,692 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,726 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,727 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,764 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,765 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,800 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,801 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,857 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,858 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,900 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:48:58,901 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:48:58,902 - __main__ - INFO - ✅ Resposta enviada para QueryBuscasBot
+2025-11-28 23:48:58,903 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:58,903 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:58,921 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:58,978 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:59,017 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:59,076 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:59,077 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:48:59,077 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:02,693 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:02,694 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:02,804 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:02,804 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:02,957 - telethon.client.users - INFO - Sleeping for 56s (0:00:56) on SendMessageRequest flood wait
+2025-11-28 23:49:02,959 - telethon.client.users - INFO - Sleeping for 56s (0:00:56) on SendMessageRequest flood wait
+2025-11-28 23:49:11,323 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:49:16,566 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:16,567 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:16,719 - telethon.client.users - INFO - Sleeping for 42s (0:00:42) on SendMessageRequest flood wait
+2025-11-28 23:49:24,023 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:49:24,024 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:49:24,025 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:49:28,478 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: ❌ O conteúdo para o PDF não está mais disponível....
+2025-11-28 23:49:29,273 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:29,273 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:29,305 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:29,306 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:29,340 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:29,340 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:29,459 - telethon.client.users - INFO - Sleeping for 29s (0:00:29) on SendMessageRequest flood wait
+2025-11-28 23:49:29,493 - telethon.client.users - INFO - Sleeping for 29s (0:00:29) on SendMessageRequest flood wait
+2025-11-28 23:49:29,494 - telethon.client.users - INFO - Sleeping for 29s (0:00:29) on SendMessageRequest flood wait
+2025-11-28 23:49:38,889 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:49:38,890 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:49:39,047 - telethon.client.users - INFO - Sleeping for 20s (0:00:20) on SendMessageRequest flood wait
+2025-11-28 23:49:55,108 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 🔍 CONSULTA DE TELEFONE REALIZADA
+
+RESULTADO DISPON...
+2025-11-28 23:49:55,109 - __main__ - INFO - 📨 Mensagem de edunsk: /telefone 11964171574...
+2025-11-28 23:49:57,520 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 📄 RESULTADO DISPONÍVEL EM PDF
+🤖 BOT: @QueryBuscasB...
+2025-11-28 23:49:58,647 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:58,649 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:58,674 - __main__ - INFO - ✅ Resposta enviada para QueryBuscasBot
+2025-11-28 23:49:58,871 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:59,054 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:59,056 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:59,074 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:49:59,112 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,113 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,176 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,179 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,201 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,268 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,271 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:49:59,273 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:50:00,346 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:50:00,347 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:50:00,380 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:50:00,380 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:50:00,532 - telethon.client.users - INFO - Sleeping for 58s (0:00:58) on SendMessageRequest flood wait
+2025-11-28 23:50:00,533 - telethon.client.users - INFO - Sleeping for 58s (0:00:58) on SendMessageRequest flood wait
+2025-11-28 23:50:02,707 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:50:02,708 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:50:02,860 - telethon.client.users - INFO - Sleeping for 56s (0:00:56) on SendMessageRequest flood wait
+2025-11-28 23:50:52,466 - __main__ - INFO - 📨 Mensagem de Vieira: /nome guilherme freitas costa...
+2025-11-28 23:50:52,466 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 🔍 CONSULTA DE NOME REALIZADA
+
+RESULTADO DISPONÍVEL...
+2025-11-28 23:50:57,724 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:50:57,724 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:50:57,755 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:50:57,755 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:50:57,772 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 📄 RESULTADO DISPONÍVEL EM PDF
+🤖 BOT: @QueryBuscasB...
+2025-11-28 23:50:57,906 - telethon.client.users - INFO - Sleeping for 1s (0:00:01) on SendMessageRequest flood wait
+2025-11-28 23:50:57,908 - telethon.client.users - INFO - Sleeping for 1s (0:00:01) on SendMessageRequest flood wait
+2025-11-28 23:50:58,275 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,330 - __main__ - INFO - ✅ Resposta enviada para QueryBuscasBot
+2025-11-28 23:50:58,331 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,334 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,353 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,422 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,425 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,426 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,685 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,685 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,800 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:58,801 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:59,013 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:59,023 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:59,065 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:59,066 - telethon.client.users - INFO - Sleeping for 60s (0:01:00) on SendMessageRequest flood wait
+2025-11-28 23:50:59,208 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:50:59,209 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:50:59,324 - telethon.client.users - INFO - Sleeping for 59s (0:00:59) on SendMessageRequest flood wait
+2025-11-28 23:51:03,023 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-28 23:51:03,023 - __main__ - ERROR - Erro Groq: Error code: 400 - {'error': {'message': 'The model `llama-3.1-70b-versatile` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-11-28 23:51:03,178 - telethon.client.users - INFO - Sleeping for 55s (0:00:55) on SendMessageRequest flood wait
+2025-11-28 23:51:07,609 - __main__ - INFO - 📨 Mensagem de QueryBuscasBot: 🤖 Clique nos botôes abaixo para conhecer os comand...
+2025-11-28 23:51:07,613 - __main__ - INFO - 📨 Mensagem de GHClone2Bot: 🌟 POR QUE ENTRAR PARA O VIP?
+
+🔥 Acesso ao acervo c...
+2025-11-28 23:51:07,615 - __main__ - INFO - 📨 Mensagem de Astro: /comandos@QueryBuscasBot...
+2025-11-28 23:51:12,191 - telethon.network.mtprotosender - INFO - Disconnecting from 149.154.175.58:443/TcpFull...
+2025-11-28 23:51:12,191 - telethon.network.mtprotosender - INFO - Disconnection from 149.154.175.58:443/TcpFull complete!
+2025-11-28 23:51:12,192 - __main__ - ERROR - ❌ Erro: You can't write in this chat (caused by SetTypingRequest)
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 484, in handle_new_message
+    await asyncio.sleep(delay)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 482, in handle_new_message
+    async with self.client.action(event.chat_id, 'typing'):
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 73, in __aexit__
+    await self._task
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 85, in _update
+    await self._client(self._request)
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SetTypingRequest)
+2025-11-28 23:51:12,195 - __main__ - ERROR - ❌ Erro: Cannot send requests while disconnected
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 484, in handle_new_message
+    await asyncio.sleep(delay)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 482, in handle_new_message
+    async with self.client.action(event.chat_id, 'typing'):
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 73, in __aexit__
+    await self._task
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 91, in _update
+    await self._client(functions.messages.SetTypingRequest(
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 72, in _call
+    future = sender.send(request, ordered=ordered)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/network/mtprotosender.py", line 178, in send
+    raise ConnectionError('Cannot send requests while disconnected')
+ConnectionError: Cannot send requests while disconnected
+2025-11-28 23:51:12,197 - __main__ - ERROR - ❌ Erro: Cannot send requests while disconnected
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 484, in handle_new_message
+    await asyncio.sleep(delay)
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/gabriel/n8n/teste2.py", line 482, in handle_new_message
+    async with self.client.action(event.chat_id, 'typing'):
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 73, in __aexit__
+    await self._task
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/chats.py", line 91, in _update
+    await self._client(functions.messages.SetTypingRequest(
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/client/users.py", line 72, in _call
+    future = sender.send(request, ordered=ordered)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gabriel/n8n/venv/lib/python3.12/site-packages/telethon/network/mtprotosender.py", line 178, in send
+    raise ConnectionError('Cannot send requests while disconnected')
+ConnectionError: Cannot send requests while disconnected
+2025-11-28 23:51:12,203 - __main__ - INFO - 🛑 Encerrando bot...
+2025-11-28 23:51:12,203 - telethon.network.mtprotosender - INFO - Not disconnecting (already have no connection)
