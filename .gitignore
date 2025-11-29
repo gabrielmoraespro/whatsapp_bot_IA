@@ -1,2 +1,6 @@
 .DS_Store\nnode_modules/\nvenv/
 node_modules/puppeteer-core/.local-chromium
+whatsapp_session/
+.wwebjs_cache/
+*.session
+*.log
